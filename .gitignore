@@ -39,3 +39,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# CV with phone number, for sending directly
+/private/
+/test-results/
+/playwright-report/
