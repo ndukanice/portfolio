@@ -21,7 +21,7 @@ const html = (phone?: string) => `<!doctype html><html lang="en"><head><meta cha
   .row { display: flex; justify-content: space-between; gap: 12pt; } .date { white-space: nowrap; color: #555; }
 </style></head><body>
 <h1>${me.name}</h1><p class="role">${me.role}</p>
-<p>${me.location}, open to remote | ${me.email}${phone ? ` | ${esc(phone)}` : ""}<br>${a(me.linkedin)} | ${a(me.github)}</p>
+<p>${me.location}, open to remote | ${me.email}${phone ? ` | ${esc(phone)}` : ""}<br>${a(me.website)} | ${a(me.linkedin)} | ${a(me.github)}</p>
 <h2>Summary</h2><p>${esc(summary)}</p>
 <h2>Skills</h2>${skills.map(([g, l]) => `<p><b>${g}:</b> ${esc(l)}</p>`).join("")}
 <h2>Experience</h2>${jobs.map((j) => `<div class="item">${row(`<b>${esc(j.title)}</b>, ${esc(j.company)}`, j.dates)}<ul>${j.points.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>`).join("")}

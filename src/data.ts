@@ -4,6 +4,7 @@ export const me = {
   role: "Software Engineer, Full-Stack Developer and AI Engineer",
   location: "Lagos, Nigeria (UTC+1)",
   email: "ndukanice@gmail.com",
+  website: "https://emmanuel-nduka-eze.vercel.app",
   linkedin: "https://www.linkedin.com/in/emmanuel-nduka-2583b3236",
   github: "https://github.com/ndukanice",
 };

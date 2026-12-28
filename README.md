@@ -1,6 +1,6 @@
 # Portfolio
 
-My portfolio website and CV. Both are built from one file, [src/data.ts](src/data.ts).
+My [portfolio website](https://emmanuel-nduka-eze.vercel.app) and CV. Both are built from one file, [src/data.ts](src/data.ts).
 
 ```sh
 npm install
