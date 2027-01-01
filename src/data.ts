@@ -63,7 +63,7 @@ export const projects: Project[] = [
     story: [
       "How old must you be to run for president of Nigeria? Thirty-five, says Section 131. Ask the Constitution a question in plain English and this finds the answer, then lets you open the passages it searched. It's for learning, not legal advice."
     ],
-    stack: ["Next.js", "TypeScript", "Supabase pgvector", "Gemini"],
+    stack: ["Next.js", "TypeScript", "Neon pgvector", "Gemini"],
     live: "https://knowyourright-ng.vercel.app",
     code: "https://github.com/ndukanice/knowyourright-ng",
     image: { src: "/projects/knowyourright.png", alt: "KnowYourRight NG answering how old you must be to run for president, citing Section 131", position: "50% 0%" },
